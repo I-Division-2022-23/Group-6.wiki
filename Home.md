@@ -53,7 +53,7 @@ it should work under less energy and give more work ,it should have dimension up
 # 2.4 Identify Function
 step3:prepare a list of design functions
 |SI.No|Function|
-|-----|--------|# 
+|-----|--------| 
 |01|installation of thermal sensors|
 |02|installation of crowd sensor alarm|
 |03|inserting people counting sensors|
