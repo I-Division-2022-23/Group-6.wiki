@@ -15,4 +15,6 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |06|Do you need crowd sensor alarm in your machine?|To control crowding in a particular safe which may lead to further consequences|function|
 |07|Do you need people  counting sensors installed in your machine?|Yes|function|
 
+
+
  
