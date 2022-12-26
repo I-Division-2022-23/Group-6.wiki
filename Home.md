@@ -7,7 +7,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 # 2.1 Questions  and Answers
 |SI.No|Questions|Answers|Objective\Function\Constraint|
 |-----|---------|-------|-----------------------------|
-|01|How many people are attending the event?|5000|constraint|
+|01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
 |03|On what time the place mostly crowded|morning and evening|objective|
 |04|why there is need of thermal sensors in crowd management|To detect the density of crowd in a particular location|function|
@@ -22,7 +22,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |01|weight of the machine|it should be light weight and transportable|
 |02|cost|machine should be built within a minimum budget|
 |03|durability of machine|machine should be resistant to all condition|
-|04|material to be used|materials used in a machine should be ecofriendly and non toxic to people|
+|04|material to be used|materials used in a machine should be ecofriendly,non toxic to people and pollution free|
 
 #2.2 Identifying Client's Objective
 
@@ -30,7 +30,7 @@ Step1:Prepare a list of design objectives
 |SI.No|Objectives|
 |-----|----------|
 |01|The machine should be affordable|
-|02|The machine should be durable|
+|02|The machine should be durable and good quality|
 |03|The machine should be user friendly|
 |04|The should be semiautomatic|
 
@@ -43,12 +43,12 @@ Step2:Prepare a list of design constraints
 |-----|-----------|
 |01|Machine should use less energy and give more work|
 |02|Dimension should be 1 cubic feet|
-|03|The cost must be less than 3000|
+|03|The cost must be less than 4000|
 |04|The machine should be completed within a month|
 
 # Problem defination version 1.2:
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
-it should work under less energy and give more work ,it should have dimension upto 1 cubic feet,the budget to build the machine should be less than 3000 and machine should be completed within a month.
+it should work under less energy and give more work ,it should have dimension upto 1 cubic feet,the budget to build the machine should be less than 4000 and machine should be completed within a month.
 
 # 2.4 Identify Function
 step3:prepare a list of design functions
@@ -60,7 +60,7 @@ step3:prepare a list of design functions
 
 #problem defination version 1.3:
 design a machine which is defination ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic.
-It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 3000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors,n it also should be inserted with crowd sensing sensors.
+It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors,n it also should be inserted with crowd sensing sensors.
 
 
 
