@@ -7,7 +7,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 # 2.1 Questions  and Answers
 |SI.No|Questions|Answers|Objective\Function\Constraint|
 |-----|---------|-------|-----------------------------|
-|01|How many people are attending the event?|4000|constraint|
+|01|How many people are attending the event?|5000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
 |03|On what time the place mostly crowded|morning and evening|objective|
 |04|why there is need of thermal sensors in crowd management|To detect the density of crowd in a particular location|function|
