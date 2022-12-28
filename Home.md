@@ -1,8 +1,8 @@
 
-# 1 . Problem statement
+#  1 . Problem statement
 
 
-##  Need statement
+##   Need statement
 Private security agency situated in Belgavi is in need of an automatic crowd control system ,which will eliminate human interference thereby avoiding possible stampedess during any festivles and rallies.
 
 # 1.1 Questions  and Answers
@@ -17,7 +17,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |07|Do you need people  counting sensors installed in your machine?|Yes|function|
 |08|Should your machine be automatic or semiautomatic|semiautomatic|objective|
 
-#Basic Survey and Requirements
+# Basic Survey and Requirements
 |SI.No|Observation from survey|Requirements|
 |-----|-----------------------|------------|
 |01|weight of the machine|it should be light weight and transportable|
@@ -25,7 +25,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |03|durability of machine|machine should be resistant to all condition|
 |04|material to be used|materials used in a machine should be ecofriendly,non toxic to people and pollution free|
 
-#1.2. Identifying Client's Objective
+# 1.2. Identifying Client's Objective
 
 Step1:Prepare a list of design objectives
 |SI.No|Objectives|
@@ -35,10 +35,10 @@ Step1:Prepare a list of design objectives
 |03|The machine should be user friendly|
 |04|The should be semiautomatic|
 
-## Problem defination version 1.1: 
+##  Problem defination version 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic
 
-1.3#Identify constraints
+# 1.3Identify constraints
 Step2:Prepare a list of design constraints
 |SI.No|constraints|
 |-----|-----------|
@@ -47,7 +47,7 @@ Step2:Prepare a list of design constraints
 |03|The cost must be less than 4000|
 |04|The machine should be completed within a month|
 
-# Problem defination version 1.2:
+#  Problem defination version 1.2:
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
 it should work under less energy and give more work ,it should have dimension upto 1 cubic feet,the budget to build the machine should be less than 4000 and machine should be completed within a month.
 
@@ -59,13 +59,13 @@ step3:prepare a list of design functions
 |02|installation of crowd sensor alarm|
 |03|inserting people counting sensors|
 
-#problem defination version 1.3:
+# problem defination version 1.3:
 design a machine which is defination ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic.
 It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors.
  
 # 2. Conceptual Design and Product architecture
 
- ###2.1. Establishing Functions
+ ### 2.1. Establishing Functions
     Table 1:List of all identified functions
 |SI.NO|Functions|
 |-----|---------|
@@ -74,10 +74,10 @@ It should work under less energy and give more work ,it should have dimension up
 |03|inserting people counting sensors|
 
 
-## 2.2. Function tree
+##  2.2. Function tree
   
 ![exp1234_page-0001](https://user-images.githubusercontent.com/120098374/209803643-0e3634a5-2ad8-49bf-b5af-11e84362ac0a.jpg)
-## 2.3. Sub System Identified
+##  2.3. Sub System Identified
 
 ### 1.crowd manegament
 ### 2. secruity unit
