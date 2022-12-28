@@ -87,6 +87,8 @@ It should work under less energy and give more work ,it should have dimension up
 
 |Function|Means1|Means2|Means3|Means4|
 |--------|------|------|------|------|
-|
+|Aurdino|<img src="https://user-images.githubusercontent.com/120098227/209839815-15229481-ac03-4fee-bb87-8533479909d0.jpeg" width="100" height="100"> ultra high aurdino|<img src="https://user-images.githubusercontent.com/120098227/209840657-02f62492-afe7-4417-946f-f49b6e2c4aa2.jpeg" width="100" height="100"> aurdino nano|< img src="https://user-images.githubusercontent.com/120098227/209841019-49a86faf-9ec2-4bdf-bbde-29321f6cc142.jpeg"width="100" height="100">aurdino leonard|
+
+
 
  
