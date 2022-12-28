@@ -94,6 +94,18 @@ It should work under less energy and give more work ,it should have dimension up
 
 
 # 3 Concept generation
+|sl.no|Name|Design|
+|-----|----|------|
+|01|jagannath|<img src="https://user-images.githubusercontent.com/120098227/209852871-45951ee1-d94b-4fbe-a928-cbfae4861a0f.jpeg" width="400" height="400"> temple crowd control|
+|02|sweeta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
+|03|sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
+|04|shrinivas|<img src="https://user-images.githubusercontent.com/120098227/209854777-1e3dade2-5600-46f7-843b-4f2f534e7bc7.jpeg" width="400" height="400"> event control|
+
+
+
+
+
+
 
 ### 3.1 selection of means for each concepts
 |subfunctions|concept 1|concept 2|concept 3|concept 4|
