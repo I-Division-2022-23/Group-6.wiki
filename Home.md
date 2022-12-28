@@ -1,7 +1,7 @@
-#2. Problem statement
+# 1## . Problem statement
 
 
-# Need statement
+##  Need statement
 Private security agency situated in Belgavi is in need of an automatic crowd control system ,which will eliminate human interference thereby avoiding possible stampedess during any festivles and rallies.
 
 # 2.1 Questions  and Answers
@@ -60,7 +60,21 @@ step3:prepare a list of design functions
 
 #problem defination version 1.3:
 design a machine which is defination ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic.
-It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors,n it also should be inserted with crowd sensing sensors.
+It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors.
+ 
+# 2. Conceptual Design and Product architecture
+
+ ###2.1. Establishing Functions
+    Table 1:List of all identified functions
+|SI.NO|Functions|
+|-----|---------|
+|01|
+|02|
+|03|
+|04|
+## ### 
+##2.2. Function tree
+  
 
 
 
