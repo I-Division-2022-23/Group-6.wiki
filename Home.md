@@ -4,7 +4,7 @@
 ##  Need statement
 Private security agency situated in Belgavi is in need of an automatic crowd control system ,which will eliminate human interference thereby avoiding possible stampedess during any festivles and rallies.
 
-# 2.1 Questions  and Answers
+# 1.1 Questions  and Answers
 |SI.No|Questions|Answers|Objective\Function\Constraint|
 |-----|---------|-------|-----------------------------|
 |01|How many people are attending the event?|4000|constraint|
@@ -24,7 +24,7 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |03|durability of machine|machine should be resistant to all condition|
 |04|material to be used|materials used in a machine should be ecofriendly,non toxic to people and pollution free|
 
-#2.2 Identifying Client's Objective
+#1.2. Identifying Client's Objective
 
 Step1:Prepare a list of design objectives
 |SI.No|Objectives|
@@ -37,7 +37,7 @@ Step1:Prepare a list of design objectives
 ## Problem defination version 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic
 
-2.3#Identify constraints
+1.3#Identify constraints
 Step2:Prepare a list of design constraints
 |SI.No|constraints|
 |-----|-----------|
@@ -50,7 +50,7 @@ Step2:Prepare a list of design constraints
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
 it should work under less energy and give more work ,it should have dimension upto 1 cubic feet,the budget to build the machine should be less than 4000 and machine should be completed within a month.
 
-# 2.4 Identify Function
+# 1.4 Identify Function
 step3:prepare a list of design functions
 |SI.No|Function|
 |-----|--------| 
