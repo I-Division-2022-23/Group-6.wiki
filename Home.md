@@ -79,10 +79,14 @@ It should work under less energy and give more work ,it should have dimension up
 ![exp1234_page-0001](https://user-images.githubusercontent.com/120098374/209803643-0e3634a5-2ad8-49bf-b5af-11e84362ac0a.jpg)
 ##  2.3. Sub System Identified
 
-### 1.crowd manegament
+### 1.crowd management
 ### 2. secruity unit
 
 
+# 2.5 Establishing means- Morphological chart
 
+|Function|Means1|Means2|Means3|Means4|
+|--------|------|------|------|------|
+|
 
  
