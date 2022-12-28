@@ -1,3 +1,4 @@
+
 # 1## . Problem statement
 
 
@@ -75,8 +76,7 @@ It should work under less energy and give more work ,it should have dimension up
 ## ### 
 ##2.2. Function tree
   
-
-
+![exp1234_page-0001](https://user-images.githubusercontent.com/120098374/209803643-0e3634a5-2ad8-49bf-b5af-11e84362ac0a.jpg)
 
 
 
