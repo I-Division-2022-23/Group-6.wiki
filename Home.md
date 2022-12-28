@@ -65,16 +65,16 @@ It should work under less energy and give more work ,it should have dimension up
  
 # 2. Conceptual Design and Product architecture
 
- ###2.1. Establishing Functions
+ 2.1. Establishing Functions
     Table 1:List of all identified functions
 |SI.NO|Functions|
 |-----|---------|
-|01|
-|02|
-|03|
-|04|
-## ### 
-##2.2. Function tree
+|01|installation of thermal sensors|
+|02|installation of crowd sensor alarm|
+|03|inserting people counting sensors|
+
+
+2.2. Function tree
   
 ![exp1234_page-0001](https://user-images.githubusercontent.com/120098374/209803643-0e3634a5-2ad8-49bf-b5af-11e84362ac0a.jpg)
 
