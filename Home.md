@@ -93,7 +93,9 @@ It should work under less energy and give more work ,it should have dimension up
 |Motors|<img src="https://user-images.githubusercontent.com/120458253/209849911-9e2cd0c3-2a4d-4e23-b3a4-ea6e5812506f.jpeg" width="100" height="100"> dc motors|<img src="https://user-images.githubusercontent.com/120458253/209850107-c55f971b-8526-49c3-9c1b-afa04465fe12.jpeg" width="100" height="100"> stepper motor|<img src="https://user-images.githubusercontent.com/120458253/209850353-3a637b90-bbea-4b4a-aad6-c776569626eb.jpeg" width="100" height="100"> universal motor|<img src="https://user-images.githubusercontent.com/120458253/209850578-cefc456f-5273-4263-8c17-62059a5c3123.jpeg" width="100" height="100"> induction motor|
 
 
-### 2.6 selection of means for each concepts
+# 3 Concept generation
+
+### 3.1 selection of means for each concepts
 |subfunctions|concept 1|concept 2|concept 3|concept 4|
 |------------|---------|---------|---------|---------|
 
