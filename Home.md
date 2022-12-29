@@ -104,14 +104,13 @@ It should work with less energy and give more work ,it should have dimension upt
 # PUGH CHART
 |Objectives |Weight |Concept 1|Concept2|Concept 3|Concept 4|
 |---------|---------|---------|--------|---------|---------|
-|Cost|----|9--------|+--------|Datum---|+--------|---------|
-|Ease of use|7------|
-|Maintenance|
-|Safety|
-|Space|
-|+Score|
-|-Score|
-|Total|
+|Cost|----|3|+|Datum|+|-|
+|Ease of use|7|++|Datum|-|+|
+|Portability|5|-|Datum|-|+|
+|Use of standard parts|7|++|Datum|-|-|
+|+Score|------------|40|------|12|21|
+|-Score|------------|-5|------|-19|-10|
+|Total|-------------|35|------|-7|11|
 
 
 |**Concept Selected:**|
