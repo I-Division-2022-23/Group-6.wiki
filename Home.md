@@ -35,10 +35,10 @@ Step1:Prepare a list of design objectives
 |03|The machine should be user friendly|
 |04|The should be semiautomatic|
 
-##  Problem defination version 1.1: 
-Design a machine which is affordable ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic
+##  PROBLEM DEFINITION VERSION 1.1: 
+Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic
 
-# 1.3Identify constraints
+# 1.3 Identifying constraints
 Step2:Prepare a list of design constraints
 |SI.No|constraints|
 |-----|-----------|
@@ -47,9 +47,9 @@ Step2:Prepare a list of design constraints
 |03|The cost must be less than 4000|
 |04|The machine should be completed within a month|
 
-#  Problem defination version 1.2:
+#  Problem definition version 1.2:
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
-it should work under less energy and give more work ,it should have dimension upto 1 cubic feet,the budget to build the machine should be less than 4000 and machine should be completed within a month.
+it should work under less energy and give more work ,it should have the dimension upto 1 cubic feet ,the budget to build the machine should be less than rupees 4000 and machine should be completed within a month with the availability of installation.
 
 # 1.4 Identify Function
 step3:prepare a list of design functions
@@ -59,9 +59,9 @@ step3:prepare a list of design functions
 |02|installation of crowd sensor alarm|
 |03|inserting people counting sensors|
 
-# problem defination version 1.3:
-design a machine which is defination ,it should be durable to control the crowd,the machine should be user friendly and it should be semiautomatic.
-It should work under less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month.machine should be installed with sensors like thermal sensors ,people counting sensors.
+# problem definition version 1.3:
+design a machine which is definition ,it should be durable to control the crowd ,the machine should be user friendly and it should be semi-automatic.
+It should work with less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month. Machine should be installed with sensors for example: thermal sensors and people count recognition sensors and beep sensors for alert.
  
 # 2. Conceptual Design and Product architecture
 
@@ -80,14 +80,14 @@ It should work under less energy and give more work ,it should have dimension up
 ##  2.3. Sub System Identified
 
 ### 1.crowd management
-### 2. secruity unit
+### 2. security unit
 
 
 # 2.5 Establishing means- Morphological chart
 
 |Function|Means1|Means2|Means3|Means4|
 |--------|------|------|------|------|
-|Aurdino|<img src="https://user-images.githubusercontent.com/120098227/209839815-15229481-ac03-4fee-bb87-8533479909d0.jpeg" width="100" height="100"> ultra high aurdino|<img src="https://user-images.githubusercontent.com/120098227/209840657-02f62492-afe7-4417-946f-f49b6e2c4aa2.jpeg" width="100" height="100"> aurdino nano|<img src="https://user-images.githubusercontent.com/120098227/209841019-49a86faf-9ec2-4bdf-bbde-29321f6cc142.jpeg" width="100" height="100"> aurdino leonard|<img src="https://user-images.githubusercontent.com/120098227/209842545-2c0cd9db-71f8-4f49-ac6e-7fd4831855b5.jpeg" width="100" height="100"> aurdino uno|
+|Arduino|<img src="https://user-images.githubusercontent.com/120098227/209839815-15229481-ac03-4fee-bb87-8533479909d0.jpeg" width="100" height="100"> ultra high Arduino|<img src="https://user-images.githubusercontent.com/120098227/209840657-02f62492-afe7-4417-946f-f49b6e2c4aa2.jpeg" width="100" height="100"> Arduino nano|<img src="https://user-images.githubusercontent.com/120098227/209841019-49a86faf-9ec2-4bdf-bbde-29321f6cc142.jpeg" width="100" height="100"> Arduino leonard|<img src="https://user-images.githubusercontent.com/120098227/209842545-2c0cd9db-71f8-4f49-ac6e-7fd4831855b5.jpeg" width="100" height="100"> Arduino uno|
 |Barricades|<img src="https://user-images.githubusercontent.com/120098227/209844404-f0a80e74-826c-41d0-8485-41a221c5cda0.jpeg" width="100" height="100"> steel barricades|<img src="https://user-images.githubusercontent.com/120098227/209845232-c9a0d155-0ec2-4e1d-9509-30af1bebf487.jpeg" width="100" height="100"> plastic pedestrian barricade|<img src="https://user-images.githubusercontent.com/120098227/209845845-359363be-2e0c-4ae2-929b-385df5bfe772.jpeg" width="100" height="100"> stanchion barricade|<img src="https://user-images.githubusercontent.com/120098227/209846752-2e81fa89-bd93-4869-8ccb-36b13d5831cb.jpeg" width="100" height="100"> retractable barrier|
 |Sensors|<img src="https://user-images.githubusercontent.com/120458253/209848602-a4cc4702-0d0c-4dbf-b3f4-d90eaa10a262.jpeg" width="100" height="100"> ir sensors|<img src="https://user-images.githubusercontent.com/120458253/209849031-16c3b85e-11e9-4cae-8b51-2f52a7a678ba.jpeg" width="100" height="100"> alchol sensors|<img src="https://user-images.githubusercontent.com/120458253/209849366-db65e97f-4772-430b-8fd6-03695cfec726.jpeg" width="100" height="100"> gyroscopic sensors|<img src="https://user-images.githubusercontent.com/120458253/209849569-9e7cf2e5-7119-4801-8b1d-170cd24c225a.jpeg" width="100" height="100"> touch sensors|
 |Motors|<img src="https://user-images.githubusercontent.com/120458253/209849911-9e2cd0c3-2a4d-4e23-b3a4-ea6e5812506f.jpeg" width="100" height="100"> dc motors|<img src="https://user-images.githubusercontent.com/120458253/209850107-c55f971b-8526-49c3-9c1b-afa04465fe12.jpeg" width="100" height="100"> stepper motor|<img src="https://user-images.githubusercontent.com/120458253/209850353-3a637b90-bbea-4b4a-aad6-c776569626eb.jpeg" width="100" height="100"> universal motor|<img src="https://user-images.githubusercontent.com/120458253/209850578-cefc456f-5273-4263-8c17-62059a5c3123.jpeg" width="100" height="100"> induction motor|
