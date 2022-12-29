@@ -96,7 +96,7 @@ It should work under less energy and give more work ,it should have dimension up
 # 3 Concept generation
 |sl.no|Name|Design|
 |-----|----|------|
-|01|jagannath|<img src="https://user-images.githubusercontent.com/120098227/209852871-45951ee1-d94b-4fbe-a928-cbfae4861a0f.jpeg" width="400" height="400"> temple crowd control|
+|01|jagannath|<img src="https://user-images.githubusercontent.com/120098227/209907903-d26eb71a-d40a-4628-a379-22e2d00be7b2.jpeg" width="400" height="400"> temple crowd control|
 |02|shrinivas|<img src="https://user-images.githubusercontent.com/120098227/209857836-7bd09e7f-f78b-4482-8c59-2d3f7d2f53b4.jpeg" width="400" height="400"> event control|
 |03|shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
 |04|sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
