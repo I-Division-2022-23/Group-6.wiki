@@ -109,15 +109,4 @@ It should work under less energy and give more work ,it should have dimension up
 
 
 
-### 3.1 selection of means for each concepts
-|subfunctions|concept 1|concept 2|concept 3|concept 4|
-|------------|---------|---------|---------|---------|
-
-
-
-
-
-
-
-
  
