@@ -101,6 +101,22 @@ It should work with less energy and give more work ,it should have dimension upt
 |03|shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
 |04|sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
 
+# PUGH CHART
+|Objectives |Weight |Concept 1|Concept2|Concept 3|Concept 4|
+|---------|---------|---------|--------|---------|---------|
+|Cost
+|Ease of use|
+|Maintenance|
+|Safety|
+|Space|
+|+Score|
+|-Score|
+|Total|
+
+
+|**Concept Selected:**|
+|---------
+
 
 
 
