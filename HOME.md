@@ -1,4 +1,3 @@
-
 #1.INTRODUCTION
 1.1 Introduction to our team
 |SR.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
@@ -7,13 +6,12 @@
 |02|SANSKRUTI B|BIOMEDICAL|TRAVELLING|BELGAVI|
 |03|JAGANATH M|CS-AI|FOOTBALL|CHIKODI|
 |04|SRINIVAS|E AND E|RIDING|LOKAPUR|
-
-#2.PROBLEM DEFINITION
-## Need Statement
+#PROBLEM Defination
+##Need Statement
 Private Security Agency situated in Belgaum is in need of an Automatic Crowd Control System, which will eliminate Human Interference and thereby avoiding
 possible stampedes during Festivals and Rallies.
 
-#2.1 Questions and Answers
+#2.1Questions and Answers
 |SI.No|Questions|Answers|Objective|Function|Constraint|
 |-----|---------|-------|---------|--------|----------|
 |01|How many people are attending the event?|4000|constraint|
@@ -40,9 +38,9 @@ possible stampedes during Festivals and Rallies.
 |03|Durability of machine|machine should be resistant to all condition|
 |04|Material to be used|materials used in a machine should be eco-friendly, non toxic to people and pollution free|
 
-##2.2 Identifying Client's Objective
+##2.2Identifying Client's Objective
 
-Step 1:Prepare a list of design objectives
+Step1:Prepare a list of design objectives
 |SI.No|Objectives|
 |-----|----------|
 |01|The machine should be affordable|
@@ -50,10 +48,10 @@ Step 1:Prepare a list of design objectives
 |03|The machine should be user friendly|
 |04|The should be semiautomatic|
 
-##  PROBLEM DEFINITION VERSION 1.1: 
+##PROBLEM DEFINITION VERSION 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic
 
-# 2.3 Identifying constraints
+#2.3Identifying constraints
 Step2:Prepare a list of design constraints
 |SI.No|Constraints|
 |-----|-----------|
@@ -63,11 +61,11 @@ Step2:Prepare a list of design constraints
 |04|The machine should be completed within a month|
 |05|Once in utilization it should work for 5 hours|
 
-#  Problem definition version 1.1:
+#Problem definition version 1.1:
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
 it should work under less energy and give more work ,it should have the dimension upto 1 cubic feet ,the budget to build the machine should be less than rupees 4000 and machine should be completed within a month with the availability of installation.
 
-# 2.4 IDENTIFY FUNCTION
+#2.4IDENTIFY FUNCTION
 Step 3:Prepare a list of Design Functions
 |SI.No|Function|
 |-----|--------| 
