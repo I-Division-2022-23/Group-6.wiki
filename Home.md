@@ -11,7 +11,7 @@
 |04|SRINIVAS|E AND E|RIDING|LOKAPUR|
 
 
-# 2. PROBLEM DEFINITION
+#2.PROBLEM DEFINITION
 ##   Need Statement
 Private Security Agency situated in Belgaum is in need of an Automatic Crowd Control System, which will eliminate Human Interference and thereby avoiding
 possible stampedes during Festivals and Rallies.
@@ -35,7 +35,7 @@ possible stampedes during Festivals and Rallies.
 |14|
 |15|
 
-# Basic Survey and Requirements
+#Basic Survey and Requirements
 
 |SI.No|Observation from survey|Requirements|
 |-----|-----------------------|------------|
@@ -44,7 +44,7 @@ possible stampedes during Festivals and Rallies.
 |03|Durability of machine|machine should be resistant to all condition|
 |04|Material to be used|materials used in a machine should be eco-friendly, non toxic to people and pollution free|
 
-## 2.2 Identifying Client's Objective
+##2.2 Identifying Client's Objective
 
 Step 1:Prepare a list of design objectives
 |SI.No|Objectives|
@@ -57,7 +57,7 @@ Step 1:Prepare a list of design objectives
 ##  PROBLEM DEFINITION VERSION 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic
 
-# 2.2 Identifying constraints
+# 2.3 Identifying constraints
 Step2:Prepare a list of design constraints
 |SI.No|Constraints|
 |-----|-----------|
