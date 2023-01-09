@@ -1,6 +1,8 @@
 
-## INTRODUCTION
-1.1.Introduction to our team
+# 1.INTRODUCTION
+
+1.1 Introduction to our team
+
 |SR.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |-----|----|------|-------|-------|-----|
 |01|SHWETA A|CS-AI|READING|BAILHONGAL|
@@ -9,14 +11,13 @@
 |04|SRINIVAS|E AND E|RIDING|LOKAPUR|
 
 
+# 2. PROBLEM DEFINITION
+##   Need Statement
+Private Security Agency situated in Belgaum is in need of an Automatic Crowd Control System, which will eliminate Human Interference and thereby avoiding
+possible stampedes during Festivals and Rallies.
 
-
-
-##   Need statement
-Private security agency situated in Belgavi is in need of an automatic crowd control system ,which will eliminate human interference thereby avoiding possible stampedess during any festivles and rallies.
-
-# 1.1 Questions  and Answers
-|SI.No|Questions|Answers|Objective\Function\Constraint|
+#2.1 Questions and Answers
+|SI.No|Questions|Answers|Objective|Function|Constraint|
 |-----|---------|-------|-----------------------------|
 |01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
@@ -26,6 +27,14 @@ Private security agency situated in Belgavi is in need of an automatic crowd con
 |06|Do you need crowd sensor alarm in your machine?|To control crowding in a particular place which may lead to further consequences|function|
 |07|Do you need people  counting sensors installed in your machine?|Yes|function|
 |08|Should your machine be automatic or semiautomatic|semiautomatic|objective|
+|09|
+|10|
+|11|
+|12|
+|13|
+|14|
+|15|
+
 
 # Basic Survey and Requirements
 |SI.No|Observation from survey|Requirements|
