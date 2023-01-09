@@ -35,18 +35,18 @@ possible stampedes during Festivals and Rallies.
 |14|
 |15|
 
-
 # Basic Survey and Requirements
+
 |SI.No|Observation from survey|Requirements|
 |-----|-----------------------|------------|
-|01|weight of the machine|it should be light weight and transportable|
-|02|cost|machine should be built within a minimum budget|
-|03|durability of machine|machine should be resistant to all condition|
-|04|material to be used|materials used in a machine should be ecofriendly,non toxic to people and pollution free|
+|01|Weight of the machine|it should be light weight and transportable|
+|02|Cost|machine should be built within a minimum budget|
+|03|Durability of machine|machine should be resistant to all condition|
+|04|Material to be used|materials used in a machine should be eco-friendly, non toxic to people and pollution free|
 
-# 1.2. Identifying Client's Objective
+## 2.2 Identifying Client's Objective
 
-Step1:Prepare a list of design objectives
+Step 1:Prepare a list of design objectives
 |SI.No|Objectives|
 |-----|----------|
 |01|The machine should be affordable|
@@ -57,35 +57,37 @@ Step1:Prepare a list of design objectives
 ##  PROBLEM DEFINITION VERSION 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic
 
-# 1.3 Identifying constraints
+# 2.2 Identifying constraints
 Step2:Prepare a list of design constraints
-|SI.No|constraints|
+|SI.No|Constraints|
 |-----|-----------|
 |01|Machine should use less energy and give more work|
 |02|Dimension should be 1 cubic feet|
 |03|The cost must be less than 4000|
 |04|The machine should be completed within a month|
+|05|Once in utilization it should work for 5 hours|
 
-#  Problem definition version 1.2:
+#  Problem definition version 1.1:
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic.
 it should work under less energy and give more work ,it should have the dimension upto 1 cubic feet ,the budget to build the machine should be less than rupees 4000 and machine should be completed within a month with the availability of installation.
 
-# 1.4 Identify Function
-step3:prepare a list of design functions
+# 2.4 IDENTIFY FUNCTION
+Step 3:Prepare a list of Design Functions
 |SI.No|Function|
 |-----|--------| 
 |01|installation of thermal sensors|
 |02|installation of crowd sensor alarm|
 |03|inserting people counting sensors|
 
-# problem definition version 1.3:
-design a machine which is definition ,it should be durable to control the crowd ,the machine should be user friendly and it should be semi-automatic.
-It should work with less energy and give more work ,it should have dimension upto 1 cubic feet ,the budget to build the machine should be less than 4000 and machine should be completed within a month. Machine should be installed with sensors for example: thermal sensors and people count recognition sensors and beep sensors for alert.
+# Problem Definition Version 1.3:
+Design a machine which is durable and efficient in controlling the crowd ,The machine should be user-friendly and it should be Semi-Automatic.
+The intake energy must be less and its output efficiency is must be good,It should have dimensions upto 1 cubic feet,The budget to build the machine should be less than 4000 and machine should be completed within a month. Machine should be acknowledged with sensors, for Example:
+1 Thermal Sensors 
+2 People Count recognition sensors and beep sensors for Alert.
  
-# 2. Conceptual Design and Product architecture
-
- ### 2.1. Establishing Functions
-    Table 1:List of all identified functions
+# 3. CONCEPTUAL DESIGN 
+### 3.1. Establishment of Functions
+Table1:List of all identified functions
 |SI.NO|Functions|
 |-----|---------|
 |01|installation of thermal sensors|
@@ -93,16 +95,17 @@ It should work with less energy and give more work ,it should have dimension upt
 |03|inserting people counting sensors|
 
 
-##  2.2. Function tree
-  
+## 3.2 FUNCTION TREE
+
 ![exp1234_page-0001](https://user-images.githubusercontent.com/120098374/209803643-0e3634a5-2ad8-49bf-b5af-11e84362ac0a.jpg)
 ##  2.3. Sub System Identified
 
-### 1.crowd management
-### 2. security unit
+### 1.Crowd management
+### 2. Security unit
 
 
-# 2.5 Establishing means- Morphological chart
+# 3.3 Establishing Means-
+ Morphological chart
 
 |Function|Means1|Means2|Means3|Means4|
 |--------|------|------|------|------|
@@ -112,13 +115,15 @@ It should work with less energy and give more work ,it should have dimension upt
 |Motors|<img src="https://user-images.githubusercontent.com/120458253/209849911-9e2cd0c3-2a4d-4e23-b3a4-ea6e5812506f.jpeg" width="100" height="100"> dc motors|<img src="https://user-images.githubusercontent.com/120458253/209850107-c55f971b-8526-49c3-9c1b-afa04465fe12.jpeg" width="100" height="100"> stepper motor|<img src="https://user-images.githubusercontent.com/120458253/209850353-3a637b90-bbea-4b4a-aad6-c776569626eb.jpeg" width="100" height="100"> universal motor|<img src="https://user-images.githubusercontent.com/120458253/209850578-cefc456f-5273-4263-8c17-62059a5c3123.jpeg" width="100" height="100"> induction motor|
 
 
-# 3 Concept generation
-|sl.no|Name|Design|
+# 3 CONCEPT GENERATION:
+
+|SR.No|Name|Design|
 |-----|----|------|
-|01|jagannath|<img src="https://user-images.githubusercontent.com/120098227/209907903-d26eb71a-d40a-4628-a379-22e2d00be7b2.jpeg" width="400" height="400"> temple crowd control|
-|02|shrinivas|<img src="https://user-images.githubusercontent.com/120098227/209908515-b2085d42-f3fa-464d-b787-132edc1b254f.jpeg" width="400" height="400"> event control|
-|03|shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
-|04|sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
+|01|Jagannath|<img src="https://user-images.githubusercontent.com/120098227/209907903-d26eb71a-d40a-4628-a379-22e2d00be7b2.jpeg" width="400" height="400"> temple crowd control|
+|02|Shrinivas|<img src="https://user-images.githubusercontent.com/120098227/209908515-b2085d42-f3fa-464d-b787-132edc1b254f.jpeg" width="400" height="400"> event control|
+|03|s
+Shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
+|04|Sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
 
 # PUGH CHART
 |Objectives |Weight |Concept 1|Concept2|Concept 3|Concept 4|
