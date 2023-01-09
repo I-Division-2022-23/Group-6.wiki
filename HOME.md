@@ -1,6 +1,5 @@
 
 #1.INTRODUCTION
-
 1.1 Introduction to our team
 |SR.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |-----|----|------|-------|-------|-----|
