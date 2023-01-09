@@ -16,7 +16,7 @@ possible stampedes during Festivals and Rallies.
 
 #2.1 Questions and Answers
 |SI.No|Questions|Answers|Objective|Function|Constraint|
-|-----|---------|-------|-----------------------------|
+|-----|---------|-------|---------|--------|----------|
 |01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
 |03|On what time the place mostly crowded|morning and evening|objective|
@@ -118,8 +118,7 @@ Table1:List of all identified functions
 |-----|----|------|
 |01|Jagannath|<img src="https://user-images.githubusercontent.com/120098227/209907903-d26eb71a-d40a-4628-a379-22e2d00be7b2.jpeg" width="400" height="400"> temple crowd control|
 |02|Shrinivas|<img src="https://user-images.githubusercontent.com/120098227/209908515-b2085d42-f3fa-464d-b787-132edc1b254f.jpeg" width="400" height="400"> event control|
-|03|s
-Shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
+|03|Shweta|<img src="https://user-images.githubusercontent.com/120098227/209853443-52fd5d5b-3098-4f04-9796-263c0ddd80ec.jpeg" width="400" height="400">IOT technology|
 |04|Sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
 
 # PUGH CHART
