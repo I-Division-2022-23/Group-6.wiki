@@ -122,7 +122,7 @@ Table1:List of all identified functions
 |04|Sanskruti|<img src="https://user-images.githubusercontent.com/120098227/209853671-a11ac312-5aaa-489f-adbe-84a3a3030bb4.jpeg" width="400" height="400">rfid technology|
 
 ## CONCEPT SELECTION
-# PUGH CHART
+#5.1 PUGH CHART
 |Objectives |Weight |Concept 1|Concept2|Concept 3|Concept 4|
 |---------|---------|---------|--------|---------|---------|
 |Cost|----|3|Datum|+|+|-|
@@ -133,9 +133,9 @@ Table1:List of all identified functions
 |-Score|------------|-5|------|-19|-10|
 |Total|-------------|35|------|-7|11|
 
+#5.2
 
-|**Concept Selected:**|
-|---------
+
 
 
 
