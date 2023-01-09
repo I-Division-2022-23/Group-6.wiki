@@ -49,7 +49,7 @@ Step1:Prepare a list of design objectives
 |03|The machine should be user friendly|
 |04|The should be semiautomatic|
 
-##PROBLEM DEFINITION VERSION 1.1: 
+##Problem Defination VERSION 1.1: 
 Design a machine which is affordable ,it should be durable to control the crowd ,the machine should be user friendly and it should be semiautomatic
 
 #2.3Identifying constraints
