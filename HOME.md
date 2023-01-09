@@ -18,7 +18,7 @@ possible stampedes during Festivals and Rallies.
 |01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
 |03|On what time the place mostly crowded|morning and evening|objective|
-|04|why there is need of thermal sensors in crowd management|To detect the density of crowd in a particular location|function|
+|04|Why there is need of thermal sensors in crowd management|To detect the density of crowd in a particular location|function|
 |05|Why there is need of valid identification proof?|For security reasons and to control crowd|objective|
 |06|Do you need crowd sensor alarm in your machine?|To control crowding in a particular place which may lead to further consequences|function|
 |07|Do you need people  counting sensors installed in your machine?|Yes|function|
@@ -70,9 +70,9 @@ it should work under less energy and give more work ,it should have the dimensio
 Step 3:Prepare a list of Design Functions
 |SI.No|Function|
 |-----|--------| 
-|01|installation of thermal sensors|
-|02|installation of crowd sensor alarm|
-|03|inserting people counting sensors|
+|01|Installation of thermal sensors|
+|02|Installation of crowd sensor alarm|
+|03|Inserting people counting sensors|
 
 # Problem Definition Version 1.3:
 Design a machine which is durable and efficient in controlling the crowd ,The machine should be user-friendly and it should be Semi-Automatic.
@@ -85,9 +85,9 @@ The intake energy must be less and its output efficiency is must be good,It shou
 Table1:List of all identified functions
 |SI.NO|Functions|
 |-----|---------|
-|01|installation of thermal sensors|
-|02|installation of crowd sensor alarm|
-|03|inserting people counting sensors|
+|01|Installation of thermal sensors|
+|02|Installation of crowd sensor alarm|
+|03|Inserting people counting sensors|
 
 
 ## 3.2 FUNCTION TREE
