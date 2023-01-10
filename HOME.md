@@ -13,7 +13,8 @@ Private Security Agency situated in Belgaum is in need of an Automatic Crowd Con
 possible stampedes during Festivals and Rallies.
 
 # 2.1 Questions and Answers
-|SI.No|Questions|Answers|Objective|Function|Constraint|
+|SI.No|Questions|Answers|Objective|Fun# 2.1 Questions and Answers
+
 |-----|---------|-------|---------|--------|----------|
 |01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
@@ -22,14 +23,9 @@ possible stampedes during Festivals and Rallies.
 |05|Why there is need of valid identification proof?|For security reasons and to control crowd|objective|
 |06|Do you need crowd sensor alarm in your machine?|To control crowding in a particular place which may lead to further consequences|function|
 |07|Do you need people  counting sensors installed in your machine?|Yes|function|
-|08|Should your machine be automatic or semiautomatic|semiautomatic|objective|
-|09|
-|10|
-|11|
-|12|
-|13|
-|14|
-|15|
+|08|Should your machine be automatic or s# 2.1 Questions and Answers
+
+
 
 # Basic Survey and Requirements
 |SI.No|Observation from survey|Requirements|
