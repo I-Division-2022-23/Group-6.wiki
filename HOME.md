@@ -13,9 +13,8 @@ Private Security Agency situated in Belgaum is in need of an Automatic Crowd Con
 possible stampedes during Festivals and Rallies.
 
 # 2.1 Questions and Answers
-|SI.No|Questions|Answers|Objective|Fun# 2.1 Questions and Answers
-
-|-----|---------|-------|---------|--------|----------|
+|SI.No|Questions|Answers|Objective|Functions|constraints|
+|-----|---------|-------|---------|--------|------------|
 |01|How many people are attending the event?|4000|constraint|
 |02|On which day the place is mostly crowded|sunday and saturday|objective|
 |03|On what time the place mostly crowded|morning and evening|objective|
