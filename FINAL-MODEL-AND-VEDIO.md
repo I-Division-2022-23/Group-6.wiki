@@ -10,6 +10,10 @@ https://user-images.githubusercontent.com/120098227/217786230-901e94e0-604c-4204
 
 https://user-images.githubusercontent.com/120098227/217786323-088dbec8-5274-4ecb-aa21-0d8cbc4cf1f7.mp4
 
+# VEDIO 3: Model Building
+
+https://user-images.githubusercontent.com/120098227/217806660-aa43f896-a7cc-4d92-887b-21de9be42dfa.mp4
+
 
 
 
