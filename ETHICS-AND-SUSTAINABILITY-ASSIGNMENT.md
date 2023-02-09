@@ -17,7 +17,7 @@
 ![ans2](https://user-images.githubusercontent.com/120098227/217768204-563b1594-9727-40c0-8bd6-362e0b69a294.jpg)
 
 # Assignment 3:
-## Sweeta A
+## Shweta A
 
 ## Problem:
 ![q4](https://user-images.githubusercontent.com/120098227/217772120-6320f5d7-ff5a-4c8a-992b-4f83fc9790d4.jpg)
