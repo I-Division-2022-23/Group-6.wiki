@@ -20,7 +20,20 @@
 ## Sweeta A
 
 ## Problem:
+![q4](https://user-images.githubusercontent.com/120098227/217772120-6320f5d7-ff5a-4c8a-992b-4f83fc9790d4.jpg)
 
+## Solution:
+![a4](https://user-images.githubusercontent.com/120098227/217772269-e11eb3f7-9c01-48f8-a443-e79f414ff461.jpg)
+
+
+# Assignment 4:
+## Sanskruti B
+
+## Problem:
+![q3](https://user-images.githubusercontent.com/120098227/217771470-f2ea3628-ab88-424c-9b9f-e75423ad1cdb.jpg)
+
+## Solution:
+![a3](https://user-images.githubusercontent.com/120098227/217771803-50bf0b2e-f8ca-41f8-b471-74de4cf533ba.jpg)
 
 
 
