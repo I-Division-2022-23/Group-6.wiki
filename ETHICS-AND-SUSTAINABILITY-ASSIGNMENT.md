@@ -39,6 +39,7 @@
 
 ## Sustainability calculation:
 
-|consumables|L(mm)|W(mm)|T/D(mm)|Weight(kg)|Volume(m^3)|Qty|Total Weight(kg)|Total volume(m^3)|Unit embodied energy(MJ/kg)|
-|-----------|-----|-----|-------|----------|-----------|---|----------------|-----------------|---------------------------|
+|consumables|L(mm)|W(mm)|T/D(mm)|Weight(kg)|Volume(m^3)|Qty|Total Weight(kg)|Total volume(m^3)|Unit embodied energy(MJ/kg)|unit embodied energy(MJ)|Total Embodied ENergy(MJ)|
+|-----------|-----|-----|-------|----------|-----------|---|----------------|-----------------|---------------------------|------------------------|-------------------------|
+
 |Foam sheet|
