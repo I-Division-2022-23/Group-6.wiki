@@ -36,3 +36,5 @@ The sensors are able to accurately measure the distance between individuals whic
   
 
 ## Photo
+
+![z](https://user-images.githubusercontent.com/120098227/222190512-b2fbc80d-40fd-40aa-bb25-10354e44b654.jpg)
