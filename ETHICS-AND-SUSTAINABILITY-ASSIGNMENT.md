@@ -41,5 +41,4 @@
 
 |consumables|L(mm)|W(mm)|T/D(mm)|Weight(kg)|Volume(m^3)|Qty|Total Weight(kg)|Total volume(m^3)|Unit embodied energy(MJ/kg)|unit embodied energy(MJ)|Total Embodied ENergy(MJ)|
 |-----------|-----|-----|-------|----------|-----------|---|----------------|-----------------|---------------------------|------------------------|-------------------------|
-
-|Foam sheet|
+|Foam sheet|150|150|2.5|0.09|0.001875|3|0.27|0.005625|85-95|-|516.375MJ|
